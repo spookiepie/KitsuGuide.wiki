@@ -5,3 +5,5 @@ This application is designed for easy browsing thru Kitsu anime archives, and se
 
 The application allows user to search anime by name, and displays all suited results as a list view under search bar.
 User is able to tap on result and go to detailed view page, where he can see detailed description of anime. From detailed view screen user is able to watch anime's trailer on Youtube, and add anime to favorites.
+
+All requests are done with Retrofit 2.0 library, Json from the server are parsed with Gson library. All images are shown with UniversalImageLoader. The application is using Realm database to store favorites.
