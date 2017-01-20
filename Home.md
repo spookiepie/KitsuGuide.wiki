@@ -1,3 +1,3 @@
 This is a simple android application, that uses the kitsu.io Api (https://kitsu.io/api/edge/) for requests.
 This application is designed for easy browsing thru Kitsu anime archives, and searching the specific anime by it's name. This application was made as a part of my test assignment, when i applied for position of junior android developer. So i decided to share my code with others, maybe someone will improve this app, or even use it as a base to create Kitsu mobile app with same functionality as a site.
-https://vk.com/photo5896338_456239146  ![](https://vk.com/photo5896338_456239147) ![](https://vk.com/photo5896338_456239148)
+![](https://vk.com/photo5896338_456239146)  ![](https://vk.com/photo5896338_456239147) ![](https://vk.com/photo5896338_456239148)
